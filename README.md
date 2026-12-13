@@ -12,9 +12,9 @@ Programowanie nie jest wymagane. Pracujesz w przeglądarce, w serwisie GitHub. T
 
 ## Mój atlas
 
-- Pseudonim:
-- Adres strony GitHub Pages:
-- Repozytorium: adres z paska przeglądarki
+- Pseudonim: propro
+- Adres strony GitHub Pages: https://lysypro420-oss.github.io/
+- Repozytorium: adres z paska przeglądarki https://lysypro420-oss.github.io/atlas-warstw-propro/
 
 Pseudonim zamiast imienia i nazwiska jest dozwolony. Nazwa konta GitHub i tak będzie widoczna przy commitach — w treści plików nie dopisuj numeru albumu, e-maila ani adresu.
 
