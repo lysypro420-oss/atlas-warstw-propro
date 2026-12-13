@@ -6,9 +6,11 @@ Odpowiedź AI nie jest źródłem, dopóki jej nie sprawdzisz. Wpis z wynikiem *
 
 Data w postaci `RRRR-MM-DD`. W kolumnie „wynik” wpisz `OK` albo `błąd`.
 
-| Data       | Ćwiczenie | Narzędzie                              | Czego zapytałem (prompt)                                 | Skrót odpowiedzi                                         | Jak sprawdziłem                        | Wynik |
-|------------|-----------|----------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------|-------|
-| 2026-12-13 | 1         |  Autokomplecja kodu visual studio code | Sam code editor zobaczył komentarz z instrukcja i zrobił | liczba.toString(2); liczba.toString(16).toUpperCase();   | Zweryfikowałem w osobnym kalkulatorze  | OK    |
+| Data       | Ćwiczenie | Narzędzie                              | Czego zapytałem (prompt)                                                                                                                                     | Skrót odpowiedzi                                                                                                                  | Jak sprawdziłem                               | Wynik |
+|------------|-----------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-------|
+| 2026-12-13 | 1         |  Autokomplecja kodu visual studio code | Sam code editor zobaczył komentarz z instrukcja i zrobił                                                                                                     | liczba.toString(2); liczba.toString(16).toUpperCase();                                                                            | Zweryfikowałem w osobnym kalkulatorze         | OK    |
+| 2026-12-13 | 1         | Github copilot - GPT 6 Luna            | stwórz mi kod odpowiedzialny za wyswietlenie zdania pod wynikiem: ostatni bit `0` oznacza liczbę parzystą, `1` nieparzystą. Nie zmieniaj nic więcej w kodzie | Dodałem wyświetlanie zdania pod wynikiem: końcowy bit 0 oznacza liczbę parzystą, a 1 — nieparzystą. Zmiany są tylko w index.html. | Zweryfikowałem wyświetlanie tekstu na stronie | OK    |
+
 ## Czego tu nie wpisuj
 
 - haseł, kluczy API, tokenów, ciasteczek sesji,
